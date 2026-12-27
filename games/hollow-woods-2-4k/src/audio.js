@@ -247,7 +247,7 @@
     }
 
     // ---------- sound effects ----------
-    play(type, x, y, v, extra) {
+    play(type, x, y, v, extra) {window.Rumble&&Rumble.sfx(type);
       if (!this.ready || this.settings.muted || this.ctx.state !== 'running') return;
       v = v == null ? 1 : v;
       let vol = v, pan = 0;
